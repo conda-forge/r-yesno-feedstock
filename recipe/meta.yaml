@@ -3,7 +3,7 @@
 
 package:
   name: r-yesno
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9b763d7a00dda536febb0ca0ad10fafe9180a09e6562e17305eb84be99921d1b
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
